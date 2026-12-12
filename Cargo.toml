@@ -1,6 +1,6 @@
 [package]
 name = "hendu"
-version = "0.1.0"
+version = "0.1.0-dev.77+20261025.a2f00a8"
 edition = "2024"
 license = "GPL-3.0-or-later"
 repository = "https://git.2lp.in/lumen/hendu"
